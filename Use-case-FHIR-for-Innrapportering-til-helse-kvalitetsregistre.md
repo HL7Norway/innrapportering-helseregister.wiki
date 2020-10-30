@@ -10,7 +10,7 @@
 
 ### Mulige spørringer (K = klient, S = server)
 **1. Pasient med diagnose i en kontekst**  
-`K: Finn pasienter med diagnose X OG der diagnosen er registrert mellom 2012 og 2019 OG er menn over 65 (REST er fantastisk!)`  
+`K: Finn pasienter med diagnose X OG der diagnosen er registrert mellom 2012 og 2019 OG er menn over 65`  
 `S: Returnerer liste med pasienter`
 
 **2. Gjenfinn en tidligere registrering på en pasient**  
