@@ -7,6 +7,14 @@
 1. La noen få tilgang til egne innrapporterte data/dokumenter
 1. Populere data i Kohortutforsker i HAP
 
+### Mulige Krav
+1. Klient kan poste dokument/skjema
+1. Klient kan søke på tidligere postede dokument med parametrene  
+ a. Pasient-id  
+ b. Seg selv (org og/eller personell)  
+ c. Dokument-id (hvis persistent)  
+ d. dokument-type
+1. Klient kan oppdatere (POST) ny versjon, f.eks. oppdatere fra DRAFT
 
 ### Mulige spørringer (K = klient, S = server)
 **1. Pasient med diagnose i en kontekst**  
